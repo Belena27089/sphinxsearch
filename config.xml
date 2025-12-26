@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module>
+  <name>sphinxsearch</name>
+  <displayName><![CDATA[Sphinx Search]]></displayName>
+  <version>1.0.0</version>
+  <author>BelenaWeb</author>
+  <tab>front_office_features</tab>
+  <is_configurable>1</is_configurable>
+  <need_instance>0</need_instance>
+  <description><![CDATA[Модуль быстрого поиска на основе Sphinx.]]></description>
+</module>
